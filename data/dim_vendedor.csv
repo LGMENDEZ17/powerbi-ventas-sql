@@ -1,0 +1,31 @@
+﻿id_vendedor,nombre,apellido,email,region,sucursal,fecha_contratacion,cargo
+1,Santiago,Vargas,vendedor1@empresa.com,Este,Sucursal G,2018-04-13,Ejecutivo de Cuentas
+2,Valeria,Mendoza,vendedor2@empresa.com,Este,Sucursal H,2023-05-22,Líder Comercial
+3,Patricia,Ortiz,vendedor3@empresa.com,Centro,Sucursal A,2022-07-12,Vendedor Sr
+4,Gabriela,Castro,vendedor4@empresa.com,Este,Sucursal G,2017-01-16,Vendedor Sr
+5,Roberto,Flores,vendedor5@empresa.com,Centro,Sucursal G,2019-04-10,Líder Comercial
+6,Patricia,Acosta,vendedor6@empresa.com,Este,Sucursal B,2019-01-22,Líder Comercial
+7,Roberto,Vargas,vendedor7@empresa.com,Norte,Sucursal H,2017-06-21,Vendedor Sr
+8,Patricia,Ríos,vendedor8@empresa.com,Sur,Sucursal A,2023-08-10,Líder Comercial
+9,Santiago,Ríos,vendedor9@empresa.com,Sur,Sucursal E,2024-08-08,Ejecutivo de Cuentas
+10,Gabriela,Castro,vendedor10@empresa.com,Oeste,Sucursal G,2017-04-29,Ejecutivo de Cuentas
+11,Valeria,Mendoza,vendedor11@empresa.com,Centro,Sucursal G,2022-05-20,Vendedor Jr
+12,Fernando,Vargas,vendedor12@empresa.com,Centro,Sucursal B,2020-10-31,Vendedor Jr
+13,Gabriela,Ortiz,vendedor13@empresa.com,Centro,Sucursal F,2019-03-04,Líder Comercial
+14,Santiago,Acosta,vendedor14@empresa.com,Centro,Sucursal H,2022-07-09,Vendedor Jr
+15,Andrés,Flores,vendedor15@empresa.com,Sur,Sucursal G,2023-07-20,Vendedor Jr
+16,Camila,Ríos,vendedor16@empresa.com,Norte,Sucursal H,2021-01-15,Ejecutivo de Cuentas
+17,Roberto,Medina,vendedor17@empresa.com,Este,Sucursal E,2021-04-21,Ejecutivo de Cuentas
+18,Gabriela,Ríos,vendedor18@empresa.com,Sur,Sucursal E,2019-12-20,Líder Comercial
+19,Camila,Ortiz,vendedor19@empresa.com,Oeste,Sucursal B,2016-10-19,Vendedor Sr
+20,Patricia,Flores,vendedor20@empresa.com,Oeste,Sucursal F,2020-07-11,Vendedor Jr
+21,Fernando,Castro,vendedor21@empresa.com,Este,Sucursal G,2019-09-14,Vendedor Sr
+22,Roberto,Vargas,vendedor22@empresa.com,Sur,Sucursal D,2016-09-23,Vendedor Jr
+23,Roberto,Acosta,vendedor23@empresa.com,Norte,Sucursal F,2022-09-07,Vendedor Sr
+24,Camila,Acosta,vendedor24@empresa.com,Centro,Sucursal G,2022-05-29,Vendedor Jr
+25,Roberto,Ríos,vendedor25@empresa.com,Este,Sucursal H,2017-11-03,Líder Comercial
+26,Valeria,Medina,vendedor26@empresa.com,Este,Sucursal C,2023-06-28,Ejecutivo de Cuentas
+27,Gabriela,Ortiz,vendedor27@empresa.com,Norte,Sucursal G,2017-01-30,Vendedor Jr
+28,Patricia,Ríos,vendedor28@empresa.com,Sur,Sucursal D,2023-08-27,Ejecutivo de Cuentas
+29,Santiago,Mendoza,vendedor29@empresa.com,Norte,Sucursal H,2018-03-05,Vendedor Sr
+30,Fernando,Mendoza,vendedor30@empresa.com,Sur,Sucursal E,2018-03-22,Ejecutivo de Cuentas
